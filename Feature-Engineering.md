@@ -1,5 +1,3 @@
-# Feature Engineering
-
 ## Overview
 Feature engineering involved creating a feature vector using PySpark's `VectorAssembler` to streamline input preparation for machine learning models.
 
