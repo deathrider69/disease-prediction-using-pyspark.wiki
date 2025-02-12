@@ -1,5 +1,3 @@
-# Data Preprocessing
-
 ## Handling Missing Values
 - Missing values in the `Age` column were filled with the column's average.
 - Other missing values were either removed or imputed based on data distribution.
