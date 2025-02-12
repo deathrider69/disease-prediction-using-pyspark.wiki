@@ -1,5 +1,3 @@
-## Machine Learning Models Applied
-
 ### Logistic Regression
 - Estimates the probability of a binary outcome based on predictor variables.
 - Used for statistical classification.
